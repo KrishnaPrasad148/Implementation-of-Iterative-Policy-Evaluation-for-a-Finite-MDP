@@ -161,14 +161,9 @@ def policy_evaluation(env, policy, gamma=0.99, theta=1e-8):
 
 Iterative policy evaluation was implemented successfully using the Gymnasium FrozenLake environment. The state-value function for the fixed random policy was estimated using the Bellman expectation equation.
 
----
 
 ## Inference
 
-```text
-
 The Policy Evaluation algorithm successfully estimated the state-value function for the FrozenLake-v1 environment under a random policy. The obtained values represent the expected future rewards from each state while following the fixed policy. States closer to the goal have higher value estimates, whereas states near less favorable positions have lower values. The value function converged after several iterations, demonstrating the effectiveness of the Bellman expectation equation in evaluating a policy in a finite Markov Decision Process.
-
----
 
 
