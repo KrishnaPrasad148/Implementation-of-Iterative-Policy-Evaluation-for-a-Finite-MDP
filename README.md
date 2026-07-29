@@ -157,10 +157,13 @@ def policy_evaluation(env, policy, gamma=0.99, theta=1e-8):
 
 ![alt text](Output_img/output.png)
 
+---
+
 ## Result
 
 Iterative policy evaluation was implemented successfully using the Gymnasium FrozenLake environment. The state-value function for the fixed random policy was estimated using the Bellman expectation equation.
 
+---
 
 ## Inference
 
